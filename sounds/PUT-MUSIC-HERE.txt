@@ -1,0 +1,8 @@
+Put your sounds here with these names:
+romantic-music.mp3
+boing.mp3
+pop.mp3
+swoosh.mp3
+oops.mp3
+transition.mp3
+success.mp3

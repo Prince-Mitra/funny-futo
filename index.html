@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#171124">
+<title>BAGMARA R POLAPAIN ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Poppins:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bg" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<div id="audioBar">
+  <button id="muteBtn" type="button" aria-label="Mute sound">🔊</button>
+  <button id="replayMusicBtn" type="button" aria-label="Replay music" hidden>🎵</button>
+</div>
+
+<!-- PAGE 1: STORY -->
+<main id="storyPage" class="page active">
+  <div class="progress" role="progressbar" aria-label="Story progress" aria-valuemin="0" aria-valuemax="100"><i id="progressFill"></i></div>
+  <button id="skipBtn" class="ghost" type="button">Skip Intro ⏭</button>
+  <div id="storyScroll" class="scroll"><div id="storyContent" class="content" aria-live="polite"></div></div>
+  <div class="dock"><button id="nextBtn" class="btn" type="button" hidden></button></div>
+</main>
+
+<!-- PAGE 2: GAME -->
+<main id="gamePage" class="page">
+  <header class="game-head">
+    <h1>THE LOVE CHALLENGE ❤️</h1>
+    <p>Can You Discover Futo's Choice?</p>
+  </header>
+  <div class="hud">
+    <h2 id="roundTitle"></h2>
+    <div id="timer" role="timer">30</div>
+  </div>
+  <div id="arena">
+    <div id="twist" hidden>
+      <div class="merge"><span class="h1">💗</span><span class="h2">💙</span></div>
+      <p>WAIT... THERE IS A TWIST! 😍</p>
+    </div>
+  </div>
+  <div id="toast" role="status"></div>
+</main>
+
+<!-- PAGE 3: FINAL -->
+<main id="finalPage" class="page">
+  <div id="finalScroll" class="scroll"><div id="finalContent" class="content" aria-live="polite"></div></div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
